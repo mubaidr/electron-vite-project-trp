@@ -1,5 +1,5 @@
 {
-  "author": "草鞋没号 <308487730@qq.com>",
+  "author": "\u8349\u978b\u6ca1\u53f7 <308487730@qq.com>",
   "debug": {
     "env": {
       "VITE_DEV_SERVER_URL": "http://127.0.0.1:7777/"
@@ -16,7 +16,7 @@
     "@playwright/test": "^1.49.0",
     "@puppeteer/browsers": "^2.4.1",
     "@types/postcss-import": "~14.0.3",
-    "@types/react": "^18.3.12",
+    "@types/react": "^19.0.8",
     "@types/react-dom": "^18.3.1",
     "@vitejs/plugin-react": "^4.3.4",
     "autoprefixer": "^10.4.20",
@@ -47,8 +47,8 @@
   "name": "electron-vite-react",
   "private": true,
   "scripts": {
-    "build": "tsc && vite build && tsx ./scripts/build.ts",
-    "dev": "vite",
+    "build": "node init && tsc && vite build && tsx ./scripts/build.ts",
+    "dev": "node init && vite",
     "lint": "eslint . --cache --fix",
     "pretest": "vite build --mode=test",
     "preview": "vite preview",

@@ -38,4 +38,4 @@ export default [
   // @ts-expect-error - Missing types
   reactPlugin.configs.flat["jsx-runtime"], // Add this if you are using React 17+
   prettierRecommended,
-]
+];

@@ -15,7 +15,6 @@ release
 *.local
 
 # Editor directories and files
-.vscode/.debug.env
 .idea
 .DS_Store
 *.suo
@@ -34,3 +33,4 @@ yarn.lock
 
 # electron browsers
 .electron-browsers
+config.bat
